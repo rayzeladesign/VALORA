@@ -1,0 +1,22 @@
+{
+  "name": "Valora",
+  "short_name": "Valora",
+  "description": "A private universe for two souls.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050818",
+  "theme_color": "#050818",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
